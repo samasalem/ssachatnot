@@ -1,0 +1,4 @@
+requests>=2.31.0
+python-dotenv>=1.0.1
+# llama-cpp-python
+groq>=0.11.0

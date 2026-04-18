@@ -1,0 +1,324 @@
+[
+  {
+    "termId": "Y1-FALL",
+    "year": 1,
+    "season": "fall",
+    "semesterIndex": 1,
+    "items": [
+      {
+        "kind": "course",
+        "courseCode": "BAS011"
+      },
+      {
+        "kind": "course",
+        "courseCode": "BAS021"
+      },
+      {
+        "kind": "course",
+        "courseCode": "BAS031"
+      },
+      {
+        "kind": "course",
+        "courseCode": "BAS041"
+      },
+      {
+        "kind": "course",
+        "courseCode": "PDE052"
+      },
+      {
+        "kind": "course",
+        "courseCode": "UNR061"
+      }
+    ]
+  },
+  {
+    "termId": "Y1-SPRING",
+    "year": 1,
+    "season": "spring",
+    "semesterIndex": 2,
+    "items": [
+      {
+        "kind": "course",
+        "courseCode": "BAS012"
+      },
+      {
+        "kind": "course",
+        "courseCode": "BAS022"
+      },
+      {
+        "kind": "course",
+        "courseCode": "BAS032"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE042"
+      },
+      {
+        "kind": "course",
+        "courseCode": "PDE051"
+      },
+      {
+        "kind": "course",
+        "courseCode": "UNR062"
+      }
+    ]
+  },
+  {
+    "termId": "Y2-FALL",
+    "year": 2,
+    "season": "fall",
+    "semesterIndex": 3,
+    "items": [
+      {
+        "kind": "course",
+        "courseCode": "BAS113"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ENG111"
+      },
+      {
+        "kind": "course",
+        "courseCode": "UNR171"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ELE121"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE141"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ECE122"
+      }
+    ]
+  },
+  {
+    "termId": "Y2-SPRING",
+    "year": 2,
+    "season": "spring",
+    "semesterIndex": 4,
+    "items": [
+      {
+        "kind": "course",
+        "courseCode": "BAS114"
+      },
+      {
+        "kind": "course",
+        "courseCode": "BAS115"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE112"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ECE131"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ECE123"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ELE151"
+      }
+    ]
+  },
+  {
+    "termId": "Y3-FALL",
+    "year": 3,
+    "season": "fall",
+    "semesterIndex": 5,
+    "items": [
+      {
+        "kind": "course",
+        "courseCode": "BAS215"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE211"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE212"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ECE231"
+      },
+      {
+        "kind": "course",
+        "courseCode": "UNR241"
+      }
+    ]
+  },
+  {
+    "termId": "Y3-SPRING",
+    "year": 3,
+    "season": "spring",
+    "semesterIndex": 6,
+    "items": [
+      {
+        "kind": "course",
+        "courseCode": "CSE221"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE213"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ECE232"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ECE221"
+      },
+      {
+        "kind": "course",
+        "courseCode": "UNR281"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CCE271"
+      }
+    ]
+  },
+  {
+    "termId": "Y4-FALL",
+    "year": 4,
+    "season": "fall",
+    "semesterIndex": 7,
+    "items": [
+      {
+        "kind": "course",
+        "courseCode": "CSE311"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ECE331"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE313"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ECE341"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE312"
+      }
+    ]
+  },
+  {
+    "termId": "Y4-SPRING",
+    "year": 4,
+    "season": "spring",
+    "semesterIndex": 8,
+    "items": [
+      {
+        "kind": "course",
+        "courseCode": "ECE342"
+      },
+      {
+        "kind": "elective_slot",
+        "group": "a",
+        "slot": "A1"
+      },
+      {
+        "kind": "elective_slot",
+        "group": "a",
+        "slot": "A2"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE315"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE314"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CCE371"
+      }
+    ]
+  },
+  {
+    "termId": "Y5-FALL",
+    "year": 5,
+    "season": "fall",
+    "semesterIndex": 9,
+    "items": [
+      {
+        "kind": "course",
+        "courseCode": "CCE481"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ECE431"
+      },
+      {
+        "kind": "elective_slot",
+        "group": "b",
+        "slot": "B1"
+      },
+      {
+        "kind": "elective_slot",
+        "group": "b",
+        "slot": "B2"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE411"
+      },
+      {
+        "kind": "course",
+        "courseCode": "UNR461"
+      },
+      {
+        "kind": "course",
+        "courseCode": "ENG412"
+      }
+    ]
+  },
+  {
+    "termId": "Y5-SPRING",
+    "year": 5,
+    "season": "spring",
+    "semesterIndex": 10,
+    "items": [
+      {
+        "kind": "course",
+        "courseCode": "CCE482"
+      },
+      {
+        "kind": "elective_slot",
+        "group": "b",
+        "slot": "B3"
+      },
+      {
+        "kind": "elective_slot",
+        "group": "b",
+        "slot": "B4"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE421"
+      },
+      {
+        "kind": "course",
+        "courseCode": "CSE422"
+      },
+      {
+        "kind": "course",
+        "courseCode": "UNR471"
+      }
+    ]
+  }
+]

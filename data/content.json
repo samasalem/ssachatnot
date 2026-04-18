@@ -1,0 +1,230 @@
+{
+  "courseCodingSystem": {
+    "description": "Each course has a code. The first part represents the department. The second part has three digits: first digit is the level, second digit is the specialization, and third digit is the course number."
+  },
+  "departmentOverview": {
+    "programName": "CCE",
+    "overview": [
+      "The CCE program combines Electronics Engineering, Communication Engineering, Computer Engineering, and Control Systems."
+    ],
+    "industries": [
+      "Software",
+      "Electronics",
+      "Communication systems",
+      "Computer networks",
+      "Control systems"
+    ],
+    "vision": [
+      "Achieve leadership in CCE.",
+      "Gain trust locally and regionally."
+    ],
+    "mission": [
+      "Prepare qualified engineers.",
+      "Compete in the job market.",
+      "Support research and community."
+    ],
+    "objectives": [
+      "Strong knowledge in math, science, and engineering.",
+      "Advanced specialization in CCE.",
+      "Practical and professional skills.",
+      "Communication and teamwork skills.",
+      "Creativity and innovation."
+    ],
+    "graduateSkills": [
+      "Solve engineering problems.",
+      "Design systems.",
+      "Work in teams.",
+      "Analyze data.",
+      "Use modern tools.",
+      "Continue lifelong learning."
+    ]
+  },
+  "interestCategories": {
+    "Software & Systems": [
+      {
+        "code": "CCE341",
+        "name": "Distributed Systems",
+        "group": "A"
+      },
+      {
+        "code": "CCE343",
+        "name": "System Programming",
+        "group": "A"
+      },
+      {
+        "code": "CCE344",
+        "name": "Software Engineering",
+        "group": "A"
+      },
+      {
+        "code": "CCE442",
+        "name": "Web Server Design and Programming",
+        "group": "B"
+      },
+      {
+        "code": "CCE447",
+        "name": "Language Processors",
+        "group": "B"
+      },
+      {
+        "code": "CCE444",
+        "name": "Selected Topics in Computer Engineering",
+        "group": "B"
+      }
+    ],
+    "Networks & Internet": [
+      {
+        "code": "CCE441",
+        "name": "Computer Networks II",
+        "group": "B"
+      },
+      {
+        "code": "CCE446",
+        "name": "Internet Engineering",
+        "group": "B"
+      },
+      {
+        "code": "CCE424",
+        "name": "Communication Security",
+        "group": "B"
+      }
+    ],
+    "Communications & Wireless": [
+      {
+        "code": "CCE331",
+        "name": "Optical Fiber Communications",
+        "group": "A"
+      },
+      {
+        "code": "CCE332",
+        "name": "Microwave Engineering",
+        "group": "A"
+      },
+      {
+        "code": "CCE421",
+        "name": "Information Theory",
+        "group": "B"
+      },
+      {
+        "code": "CCE422",
+        "name": "Selected Topics in Communications Engineering",
+        "group": "B"
+      },
+      {
+        "code": "CCE423",
+        "name": "Satellite Communications",
+        "group": "B"
+      },
+      {
+        "code": "CCE427",
+        "name": "Wireless Communications",
+        "group": "B"
+      }
+    ],
+    "Electronics & Hardware": [
+      {
+        "code": "CCE311",
+        "name": "Integrated Circuits",
+        "group": "A"
+      },
+      {
+        "code": "CCE411",
+        "name": "Industrial Electronics",
+        "group": "B"
+      },
+      {
+        "code": "CCE412",
+        "name": "Introduction to Nanotechnology",
+        "group": "B"
+      }
+    ],
+    "Signal Processing & Multimedia": [
+      {
+        "code": "CCE342",
+        "name": "Multimedia Systems",
+        "group": "A"
+      },
+      {
+        "code": "CCE425",
+        "name": "Adaptive Filters",
+        "group": "B"
+      },
+      {
+        "code": "CCE426",
+        "name": "Acoustics",
+        "group": "B"
+      },
+      {
+        "code": "CCE461",
+        "name": "Digital Image Processing",
+        "group": "B"
+      }
+    ],
+    "AI & Data Science": [
+      {
+        "code": "CCE443",
+        "name": "Big Data Analytics",
+        "group": "B"
+      },
+      {
+        "code": "CCE445",
+        "name": "Game Theory and Decision Making",
+        "group": "B"
+      }
+    ],
+    "Control & Automation": [
+      {
+        "code": "CCE345",
+        "name": "Control Systems II",
+        "group": "A"
+      }
+    ],
+    "Biomedical & Emerging Tech": [
+      {
+        "code": "CCE462",
+        "name": "Biomedical Engineering",
+        "group": "B"
+      },
+      {
+        "code": "CCE463",
+        "name": "Communications for Genetics and Bioinformatics",
+        "group": "B"
+      },
+      {
+        "code": "CCE464",
+        "name": "Neural Engineering",
+        "group": "B"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "How many credit hours do I need to graduate?",
+      "answer": "You need 160 credit hours to graduate, and you must complete two graduation projects."
+    },
+    {
+      "question": "What is the maximum allowed absence?",
+      "answer": "The maximum allowed absence is 25 percent. If you exceed it, you are not allowed to continue the course."
+    },
+    {
+      "question": "How many credit hours can I register based on GPA?",
+      "answer": "Regular semester limits are 14 credit hours if GPA is below 2.0, 18 credit hours if GPA is from 2.0 to below 3.0, and 21 credit hours if GPA is 3.0 or above."
+    },
+    {
+      "question": "How many courses can I take in summer?",
+      "answer": "In summer, the normal maximum is 2 courses. The system can allow 3 in a special graduation case."
+    },
+    {
+      "question": "When can I choose Group A and Group B electives?",
+      "answer": "You can choose 2 Group A electives after completing 64 credit hours, and 4 Group B electives after completing 112 credit hours."
+    },
+    {
+      "question": "Can I withdraw from a course at any time?",
+      "answer": "No. Students cannot withdraw after 4 weeks from the semester start."
+    },
+    {
+      "question": "What happens if I retake a course?",
+      "answer": "If you retake a course, the maximum grade is B+."
+    }
+  ]
+}

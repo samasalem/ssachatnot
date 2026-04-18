@@ -1,0 +1,130 @@
+{
+  "academicStages": {
+    "freshman": {
+      "minCredits": 0,
+      "maxCredits": 32
+    },
+    "sophomore": {
+      "minCredits": 32,
+      "maxCredits": 64
+    },
+    "junior": {
+      "minCredits": 64,
+      "maxCredits": 112
+    },
+    "senior": {
+      "minCredits": 112,
+      "maxCredits": 160
+    }
+  },
+  "electiveRules": {
+    "groupA": {
+      "minCompletedCredits": 64,
+      "requiredCount": 2
+    },
+    "groupB": {
+      "minCompletedCredits": 112,
+      "requiredCount": 4
+    }
+  },
+  "specialCourseRules": {
+    "UNVS101": {
+      "creditHours": 0
+    },
+    "CCE171": {
+      "creditHours": 0,
+      "minEarnedCreditsToEnroll": 32,
+      "summerCourseCountable": false
+    },
+    "CCE271": {
+      "creditHours": 1,
+      "minEarnedCreditsToEnroll": 64
+    },
+    "CCE371": {
+      "creditHours": 1,
+      "minEarnedCreditsToEnroll": 112
+    },
+    "CCE481": {
+      "creditHours": 2,
+      "minEarnedCreditsToEnroll": 112
+    },
+    "CCE482": {
+      "creditHours": 3,
+      "minEarnedCreditsToEnroll": 112
+    }
+  },
+  "semesterSystem": {
+    "regularWeeks": 14,
+    "summerWeeks": 7
+  },
+  "graduationRequirements": {
+    "totalCreditHours": 160,
+    "minimumPassingGPAOrGradeText": "D",
+    "graduationProjectsRequired": 2
+  },
+  "registrationRules": {
+    "regularSemester": [
+      {
+        "maxGPAExclusive": 2.0,
+        "maxCreditHours": 14
+      },
+      {
+        "minGPAInclusive": 2.0,
+        "maxGPAExclusive": 3.0,
+        "maxCreditHours": 18
+      },
+      {
+        "minGPAInclusive": 3.0,
+        "maxCreditHours": 21
+      }
+    ],
+    "summerSemester": {
+      "normalMaxCourses": 2,
+      "specialGraduationMaxCourses": 3,
+      "specialGraduationRule": {
+        "minEarnedCredits": 112,
+        "maxRemainingCreditHours": 18,
+        "description": "Allow a third summer course when the student is in senior stage and close enough to graduation."
+      }
+    }
+  },
+  "generalRules": {
+    "creditHourSystem": true,
+    "attendanceMaxAbsencePercent": 25,
+    "cannotWithdrawAfterWeeks": 4,
+    "retakeMaxGrade": "B+",
+    "maxCoursesForImprovement": 5,
+    "studentResponsibilities": [
+      "Students must update their personal data.",
+      "Late payment may lead to a penalty."
+    ],
+    "transferRules": [
+      "Transfer student GPA starts from 0 if the student transfers from general departments to credit-hour departments.",
+      "Freshman (Level 0) GPA = 0."
+    ],
+    "departmentTransfer": [
+      "There are other departments beside CCE.",
+      "Students can change their department subject to rules and availability."
+    ]
+  },
+  "roadmapRules": {
+    "includeSummerByDefault": false,
+    "maxRoadmapTerms": 24,
+    "freshStudentIgnores": [
+      "gpa",
+      "completedCourses"
+    ]
+  },
+  "requiredZeroCreditCourses": [
+    "UNVS101",
+    "CCE171"
+  ],
+  "requiredTrainingCourses": [
+    "CCE271",
+    "CCE371"
+  ],
+  "requiredProjectCourses": [
+    "CCE481",
+    "CCE482"
+  ]
+}

@@ -1,0 +1,1236 @@
+[
+  {
+    "courseCode": "BAS011",
+    "courseTitle": "Mathematics I",
+    "courseTitleAr": "رياضيات (1)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "BAS012",
+    "courseTitle": "Mathematics II",
+    "courseTitleAr": "رياضيات (2)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS011"
+    ]
+  },
+  {
+    "courseCode": "BAS021",
+    "courseTitle": "Mechanics I",
+    "courseTitleAr": "ميكانيكا (1)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "BAS022",
+    "courseTitle": "Mechanics II",
+    "courseTitleAr": "ميكانيكا (2)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS021"
+    ]
+  },
+  {
+    "courseCode": "BAS031",
+    "courseTitle": "Physics I",
+    "courseTitleAr": "فيزياء (1)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "BAS032",
+    "courseTitle": "Physics II",
+    "courseTitleAr": "فيزياء (2)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "BAS041",
+    "courseTitle": "Engineering Chemistry Fundamentals",
+    "courseTitleAr": "أساسيات الكيمياء الهندسية",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "CSE042",
+    "courseTitle": "Introduction to Computer Systems",
+    "courseTitleAr": "مقدمة لنظم الحاسب",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "PDE051",
+    "courseTitle": "Manufacturing Engineering Principles",
+    "courseTitleAr": "مبادئ هندسة التصنيع",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "PDE052",
+    "courseTitle": "Engineering Drawing",
+    "courseTitleAr": "رسم هندسي",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "UNR061",
+    "courseTitle": "English Language I",
+    "courseTitleAr": "لغة إنجليزية (1)",
+    "creditHours": 2,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "UNR062",
+    "courseTitle": "English Language II",
+    "courseTitleAr": "لغة إنجليزية (2)",
+    "creditHours": 2,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "UNR061"
+    ]
+  },
+  {
+    "courseCode": "UNVS101",
+    "courseTitle": "Community Issues",
+    "courseTitleAr": "القضايا المجتمعية",
+    "creditHours": 0,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "BAS113",
+    "courseTitle": "Mathematics III",
+    "courseTitleAr": "رياضيات (3)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS012"
+    ]
+  },
+  {
+    "courseCode": "BAS114",
+    "courseTitle": "Mathematics IV",
+    "courseTitleAr": "رياضيات (4)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS113"
+    ]
+  },
+  {
+    "courseCode": "BAS115",
+    "courseTitle": "Probability and Statistics",
+    "courseTitleAr": "نظرية احتمالات وإحصاء",
+    "creditHours": 2,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS012"
+    ]
+  },
+  {
+    "courseCode": "CCE171",
+    "courseTitle": "Practical Training",
+    "courseTitleAr": "تدريب عملي",
+    "creditHours": 0,
+    "courseType": "training",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "CSE112",
+    "courseTitle": "Data Structures and Algorithms",
+    "courseTitleAr": "خوارزميات وهياكل بيانات",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE042"
+    ]
+  },
+  {
+    "courseCode": "CSE141",
+    "courseTitle": "Digital Design I",
+    "courseTitleAr": "تصميم رقمي (1)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE042"
+    ]
+  },
+  {
+    "courseCode": "ECE122",
+    "courseTitle": "Solid State Electronics",
+    "courseTitleAr": "إلكترونيات الجوامد",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS031",
+      "BAS032"
+    ]
+  },
+  {
+    "courseCode": "ELE121",
+    "courseTitle": "Electric Circuits",
+    "courseTitleAr": "دوائر كهربية",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS032"
+    ]
+  },
+  {
+    "courseCode": "ECE123",
+    "courseTitle": "Electronic Fundamentals",
+    "courseTitleAr": "أساسيات إلكترونية",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "ELE121",
+      "ECE122"
+    ]
+  },
+  {
+    "courseCode": "ECE131",
+    "courseTitle": "Signals and Systems",
+    "courseTitleAr": "إشارات ومنظومات",
+    "creditHours": 2,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS113"
+    ]
+  },
+  {
+    "courseCode": "ELE151",
+    "courseTitle": "Electrical Machines and Power",
+    "courseTitleAr": "قوى وآلات كهربية",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "ELE121"
+    ]
+  },
+  {
+    "courseCode": "ENG111",
+    "courseTitle": "Technical Report Writing",
+    "courseTitleAr": "كتابة التقارير الفنية",
+    "creditHours": 2,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "UNR061"
+    ]
+  },
+  {
+    "courseCode": "UNR171",
+    "courseTitle": "History of Engineering Technology",
+    "courseTitleAr": "تاريخ الهندسة التكنولوجيا",
+    "creditHours": 1,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "BAS215",
+    "courseTitle": "Mathematics V",
+    "courseTitleAr": "رياضيات (5)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS113"
+    ]
+  },
+  {
+    "courseCode": "CCE271",
+    "courseTitle": "Field Training I",
+    "courseTitleAr": "التدريب الميداني (1)",
+    "creditHours": 1,
+    "courseType": "training",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "CSE211",
+    "courseTitle": "Digital Design II",
+    "courseTitleAr": "تصميم رقمي (2)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE141"
+    ]
+  },
+  {
+    "courseCode": "CSE212",
+    "courseTitle": "Database Systems",
+    "courseTitleAr": "أنظمة قواعد البيانات",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE112"
+    ]
+  },
+  {
+    "courseCode": "CSE213",
+    "courseTitle": "Computer Architecture",
+    "courseTitleAr": "معمار حاسب",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE211"
+    ]
+  },
+  {
+    "courseCode": "CSE221",
+    "courseTitle": "Control Systems I",
+    "courseTitleAr": "تحكم (1)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS113",
+      "ELE121"
+    ]
+  },
+  {
+    "courseCode": "CSE311",
+    "courseTitle": "Operating Systems",
+    "courseTitleAr": "نظم التشغيل",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE213"
+    ]
+  },
+  {
+    "courseCode": "CSE312",
+    "courseTitle": "Computer Networks I",
+    "courseTitleAr": "شبكات الحاسب (1)",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE042"
+    ]
+  },
+  {
+    "courseCode": "CSE313",
+    "courseTitle": "Microprocessors",
+    "courseTitleAr": "معالجات دقيقة",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE213"
+    ]
+  },
+  {
+    "courseCode": "ECE221",
+    "courseTitle": "Electronic Circuits",
+    "courseTitleAr": "دوائر الكترونية",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "ECE123"
+    ]
+  },
+  {
+    "courseCode": "ECE231",
+    "courseTitle": "Digital Signal Processing",
+    "courseTitleAr": "معالجة الإشارات الرقمية",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "ECE131"
+    ]
+  },
+  {
+    "courseCode": "ECE232",
+    "courseTitle": "Analog Communication Systems",
+    "courseTitleAr": "نظم الاتصالات التماثلية",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS114",
+      "ECE131"
+    ]
+  },
+  {
+    "courseCode": "ECE331",
+    "courseTitle": "Digital Communication Systems",
+    "courseTitleAr": "نظم الاتصالات الرقمية",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "ECE232"
+    ]
+  },
+  {
+    "courseCode": "ECE341",
+    "courseTitle": "Electromagnetic Fields",
+    "courseTitleAr": "مجالات كهرومغناطيسية",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "BAS113",
+      "ELE121"
+    ]
+  },
+  {
+    "courseCode": "UNR241",
+    "courseTitle": "Communication & Presentation Skills",
+    "courseTitleAr": "مهارات الاتصال والعرض",
+    "creditHours": 2,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "UNR281",
+    "courseTitle": "Law and Human Rights",
+    "courseTitleAr": "القانون وحقوق الإنسان",
+    "creditHours": 2,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "CCE371",
+    "courseTitle": "Field Training II",
+    "courseTitleAr": "التدريب الميداني (2)",
+    "creditHours": 1,
+    "courseType": "training",
+    "prerequisiteCodes": [
+      "CCE271"
+    ]
+  },
+  {
+    "courseCode": "CCE481",
+    "courseTitle": "Graduation Project I",
+    "courseTitleAr": "مشروع تخرج (1)",
+    "creditHours": 2,
+    "courseType": "project",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "CCE482",
+    "courseTitle": "Graduation Project II",
+    "courseTitleAr": "مشروع تخرج (2)",
+    "creditHours": 3,
+    "courseType": "project",
+    "prerequisiteCodes": [
+      "CCE481"
+    ]
+  },
+  {
+    "courseCode": "CSE314",
+    "courseTitle": "Computer Graphics",
+    "courseTitleAr": "رسم بالحاسب",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE042"
+    ]
+  },
+  {
+    "courseCode": "CSE315",
+    "courseTitle": "Embedded Systems",
+    "courseTitleAr": "الانظمة المتضمنة",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE213"
+    ]
+  },
+  {
+    "courseCode": "CSE411",
+    "courseTitle": "Advanced Programming Techniques",
+    "courseTitleAr": "تقنيات البرمجة المتقدمة",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE042"
+    ]
+  },
+  {
+    "courseCode": "CSE421",
+    "courseTitle": "Programmable Logic Control",
+    "courseTitleAr": "التحكم المنطقي المبرمج",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE221"
+    ]
+  },
+  {
+    "courseCode": "CSE422",
+    "courseTitle": "Artificial Intelligence",
+    "courseTitleAr": "الذكاء الاصطناعي",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "CSE112"
+    ]
+  },
+  {
+    "courseCode": "ECE342",
+    "courseTitle": "Waveguides and Antennas",
+    "courseTitleAr": "المرشدات والهوائيات",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "ECE341"
+    ]
+  },
+  {
+    "courseCode": "ECE431",
+    "courseTitle": "Mobile Communications",
+    "courseTitleAr": "اتصالات المحمول",
+    "creditHours": 3,
+    "courseType": "mandatory",
+    "prerequisiteCodes": [
+      "ECE331"
+    ]
+  },
+  {
+    "courseCode": "ENG412",
+    "courseTitle": "Project Management",
+    "courseTitleAr": "إدارة مشروعات",
+    "creditHours": 2,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "UNR461",
+    "courseTitle": "Professional Ethics",
+    "courseTitleAr": "آداب واخلاقيات المهنة",
+    "creditHours": 2,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "UNR471",
+    "courseTitle": "Marketing",
+    "courseTitleAr": "التسويق",
+    "creditHours": 2,
+    "courseType": "mandatory",
+    "prerequisiteCodes": []
+  },
+  {
+    "courseCode": "ELEC1",
+    "courseTitle": "German Language",
+    "courseTitleAr": "اللغة الالمانية",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [],
+    "tags": [
+      {
+        "tagId": "german_language",
+        "score": 10
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE311",
+    "courseTitle": "Integrated Circuits",
+    "courseTitleAr": "الدوائر المتكاملة",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "a",
+    "prerequisiteCodes": [
+      "ECE221"
+    ],
+    "tags": [
+      {
+        "tagId": "integrated_circuits",
+        "score": 10
+      },
+      {
+        "tagId": "electronics",
+        "score": 8
+      },
+      {
+        "tagId": "industrial_electronics",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE331",
+    "courseTitle": "Optical Fiber Communications",
+    "courseTitleAr": "الألياف البصرية",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "a",
+    "prerequisiteCodes": [
+      "ECE341"
+    ],
+    "tags": [
+      {
+        "tagId": "optical_fiber",
+        "score": 10
+      },
+      {
+        "tagId": "em_fields",
+        "score": 7
+      },
+      {
+        "tagId": "digital_communications",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE332",
+    "courseTitle": "Microwave Engineering",
+    "courseTitleAr": "هندسة الميكروويف",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "a",
+    "prerequisiteCodes": [
+      "ECE341"
+    ],
+    "tags": [
+      {
+        "tagId": "microwave_rf",
+        "score": 10
+      },
+      {
+        "tagId": "em_fields",
+        "score": 8
+      },
+      {
+        "tagId": "wireless_communications",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE341",
+    "courseTitle": "Distributed Systems",
+    "courseTitleAr": "الانظمة الموزعة",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "a",
+    "prerequisiteCodes": [
+      "CSE042"
+    ],
+    "tags": [
+      {
+        "tagId": "distributed_systems",
+        "score": 10
+      },
+      {
+        "tagId": "computer_networks",
+        "score": 6
+      },
+      {
+        "tagId": "software_engineering",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE342",
+    "courseTitle": "Multimedia Systems",
+    "courseTitleAr": "Multimedia",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "a",
+    "prerequisiteCodes": [
+      "CSE042"
+    ],
+    "tags": [
+      {
+        "tagId": "multimedia",
+        "score": 10
+      },
+      {
+        "tagId": "image_processing",
+        "score": 6
+      },
+      {
+        "tagId": "audio_processing",
+        "score": 5
+      },
+      {
+        "tagId": "digital_signal_processing",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE343",
+    "courseTitle": "System Programming",
+    "courseTitleAr": "برمجة أنظمة الحاسب الآلي",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "a",
+    "prerequisiteCodes": [],
+    "tags": [
+      {
+        "tagId": "system_programming",
+        "score": 10
+      },
+      {
+        "tagId": "software_engineering",
+        "score": 4
+      },
+      {
+        "tagId": "computer_networks",
+        "score": 2
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE344",
+    "courseTitle": "Software Engineering",
+    "courseTitleAr": "هندسة البرمجيات",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "a",
+    "prerequisiteCodes": [
+      "CSE042"
+    ],
+    "tags": [
+      {
+        "tagId": "software_engineering",
+        "score": 10
+      },
+      {
+        "tagId": "web_backend",
+        "score": 4
+      },
+      {
+        "tagId": "distributed_systems",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE345",
+    "courseTitle": "Control Systems II",
+    "courseTitleAr": "تحكم (2)",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "a",
+    "prerequisiteCodes": [
+      "CSE221"
+    ],
+    "tags": [
+      {
+        "tagId": "control_systems",
+        "score": 10
+      },
+      {
+        "tagId": "decision_making",
+        "score": 4
+      },
+      {
+        "tagId": "digital_signal_processing",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE411",
+    "courseTitle": "Industrial Electronics",
+    "courseTitleAr": "الالكترونيات الصناعية",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "CCE311"
+    ],
+    "tags": [
+      {
+        "tagId": "industrial_electronics",
+        "score": 10
+      },
+      {
+        "tagId": "electronics",
+        "score": 7
+      },
+      {
+        "tagId": "integrated_circuits",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE412",
+    "courseTitle": "Introduction to Nanotechnology",
+    "courseTitleAr": "مقدمة إلى النانوتكنولوجى",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "ECE341"
+    ],
+    "tags": [
+      {
+        "tagId": "nanotechnology",
+        "score": 10
+      },
+      {
+        "tagId": "em_fields",
+        "score": 4
+      },
+      {
+        "tagId": "electronics",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE421",
+    "courseTitle": "Information Theory",
+    "courseTitleAr": "نظرية المعلومات",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "ECE232"
+    ],
+    "tags": [
+      {
+        "tagId": "information_theory",
+        "score": 10
+      },
+      {
+        "tagId": "digital_communications",
+        "score": 6
+      },
+      {
+        "tagId": "analog_communications",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE422",
+    "courseTitle": "Selected Topics in Communications Engineering",
+    "courseTitleAr": "موضوعات مختاره في هندسة الاتصالات",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "ECE331"
+    ],
+    "tags": [
+      {
+        "tagId": "communications_topics",
+        "score": 10
+      },
+      {
+        "tagId": "digital_communications",
+        "score": 6
+      },
+      {
+        "tagId": "wireless_communications",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE423",
+    "courseTitle": "Satellite Communications",
+    "courseTitleAr": "اتصالات الأقمار الصناعية",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "ECE331"
+    ],
+    "tags": [
+      {
+        "tagId": "satellite_communications",
+        "score": 10
+      },
+      {
+        "tagId": "digital_communications",
+        "score": 5
+      },
+      {
+        "tagId": "microwave_rf",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE424",
+    "courseTitle": "Communication Security",
+    "courseTitleAr": "أمن الاتصالات",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "ECE331"
+    ],
+    "tags": [
+      {
+        "tagId": "secure_communications",
+        "score": 10
+      },
+      {
+        "tagId": "digital_communications",
+        "score": 6
+      },
+      {
+        "tagId": "computer_networks",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE425",
+    "courseTitle": "Adaptive Filters",
+    "courseTitleAr": "المرشحات التوافقية",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "ECE231"
+    ],
+    "tags": [
+      {
+        "tagId": "filters",
+        "score": 10
+      },
+      {
+        "tagId": "digital_signal_processing",
+        "score": 8
+      },
+      {
+        "tagId": "signal_processing",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE426",
+    "courseTitle": "Acoustics",
+    "courseTitleAr": "صوتيات",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "CCE332"
+    ],
+    "tags": [
+      {
+        "tagId": "audio_processing",
+        "score": 10
+      },
+      {
+        "tagId": "signal_processing",
+        "score": 7
+      },
+      {
+        "tagId": "multimedia",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE427",
+    "courseTitle": "Wireless Communications",
+    "courseTitleAr": "الاتصالات اللاسلكية",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "ECE331"
+    ],
+    "tags": [
+      {
+        "tagId": "wireless_communications",
+        "score": 10
+      },
+      {
+        "tagId": "microwave_rf",
+        "score": 6
+      },
+      {
+        "tagId": "digital_communications",
+        "score": 5
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE441",
+    "courseTitle": "Computer Networks II",
+    "courseTitleAr": "شبكات الحاسب (2)",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "CSE312"
+    ],
+    "tags": [
+      {
+        "tagId": "computer_networks",
+        "score": 10
+      },
+      {
+        "tagId": "internet_engineering",
+        "score": 5
+      },
+      {
+        "tagId": "secure_communications",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE442",
+    "courseTitle": "Web Server Design and Programming",
+    "courseTitleAr": "تصميم وبرمجة خادم الويب",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "CSE042"
+    ],
+    "tags": [
+      {
+        "tagId": "web_backend",
+        "score": 10
+      },
+      {
+        "tagId": "software_engineering",
+        "score": 6
+      },
+      {
+        "tagId": "computer_networks",
+        "score": 4
+      },
+      {
+        "tagId": "data_engineering",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE443",
+    "courseTitle": "Big Data Analytics",
+    "courseTitleAr": "تحليل البيانات الضخمة",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "CSE212"
+    ],
+    "tags": [
+      {
+        "tagId": "big_data",
+        "score": 10
+      },
+      {
+        "tagId": "data_engineering",
+        "score": 8
+      },
+      {
+        "tagId": "web_backend",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE444",
+    "courseTitle": "Selected Topics in Computer Engineering",
+    "courseTitleAr": "موضوعات مختارة في هندسة الحاسب",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "CSE213"
+    ],
+    "tags": [
+      {
+        "tagId": "computer_engineering_topics",
+        "score": 10
+      },
+      {
+        "tagId": "software_engineering",
+        "score": 4
+      },
+      {
+        "tagId": "computer_networks",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE445",
+    "courseTitle": "Game Theory and Decision Making",
+    "courseTitleAr": "نظرية اللعبة واتخاذ القرارات",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "CSE411"
+    ],
+    "tags": [
+      {
+        "tagId": "game_theory",
+        "score": 10
+      },
+      {
+        "tagId": "decision_making",
+        "score": 8
+      },
+      {
+        "tagId": "software_engineering",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE446",
+    "courseTitle": "Internet Engineering",
+    "courseTitleAr": "هندسة الانترنت",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "CSE042"
+    ],
+    "tags": [
+      {
+        "tagId": "internet_engineering",
+        "score": 10
+      },
+      {
+        "tagId": "computer_networks",
+        "score": 7
+      },
+      {
+        "tagId": "distributed_systems",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE447",
+    "courseTitle": "Language Processors",
+    "courseTitleAr": "معالجات لغة",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "CSE311"
+    ],
+    "tags": [
+      {
+        "tagId": "compilers",
+        "score": 10
+      },
+      {
+        "tagId": "system_programming",
+        "score": 4
+      },
+      {
+        "tagId": "software_engineering",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE461",
+    "courseTitle": "Digital Image Processing",
+    "courseTitleAr": "معالجة الصور الرقمية",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "ECE231"
+    ],
+    "tags": [
+      {
+        "tagId": "image_processing",
+        "score": 10
+      },
+      {
+        "tagId": "digital_signal_processing",
+        "score": 8
+      },
+      {
+        "tagId": "signal_processing",
+        "score": 6
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE462",
+    "courseTitle": "Biomedical Engineering",
+    "courseTitleAr": "هندسة طبية",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [],
+    "tags": [
+      {
+        "tagId": "biomedical_engineering",
+        "score": 10
+      },
+      {
+        "tagId": "signal_processing",
+        "score": 3
+      },
+      {
+        "tagId": "electronics",
+        "score": 3
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE463",
+    "courseTitle": "Communications for Genetics and Bioinformatics",
+    "courseTitleAr": "هندسة الاتصالات لعلم الوراثة والمعلوماتية الحيوية",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [],
+    "tags": [
+      {
+        "tagId": "bioinformatics",
+        "score": 10
+      },
+      {
+        "tagId": "data_engineering",
+        "score": 4
+      },
+      {
+        "tagId": "digital_communications",
+        "score": 4
+      }
+    ]
+  },
+  {
+    "courseCode": "CCE464",
+    "courseTitle": "Neural Engineering",
+    "courseTitleAr": "الهندسة العصبية",
+    "creditHours": 3,
+    "courseType": "elective",
+    "electiveGroup": "b",
+    "prerequisiteCodes": [
+      "ECE231"
+    ],
+    "tags": [
+      {
+        "tagId": "neural_engineering",
+        "score": 10
+      },
+      {
+        "tagId": "biomedical_engineering",
+        "score": 6
+      },
+      {
+        "tagId": "digital_signal_processing",
+        "score": 5
+      }
+    ]
+  }
+]
